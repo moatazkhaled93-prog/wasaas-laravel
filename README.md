@@ -18,7 +18,7 @@ composer require wasaas/wasaas-php
 
 **2. Auth** — create an API key
 
-Sign up at [wasaas.org](https://wasaas.org/register?utm_source=github&utm_medium=readme&utm_campaign=wasaas-laravel) — [7-day free trial, no card required](https://wasaas.org?ref=github-wasaas-laravel). Then go to **API Keys → Create API Key** in the dashboard. Keys look like `wsa_...` and are shown only once. See [pricing](https://wasaas.org/pricing) for plan limits.
+Sign up at [wasaas.org](https://wasaas.org/register?utm_source=github&utm_medium=readme&utm_campaign=wasaas-laravel) — [free Developer Sandbox, no card, no time limit](https://wasaas.org?ref=github-wasaas-laravel). Then go to **API Keys → Create API Key** in the dashboard. Keys look like `wsa_...` and are shown only once. See [pricing](https://wasaas.org/pricing?utm_source=github&utm_medium=readme&utm_campaign=wasaas-laravel) for plan limits (sandbox: 100 messages/month; Solo $9/month: 1,000 messages/month).
 
 In Laravel, publish the config and set the key in `.env`:
 
@@ -233,7 +233,7 @@ Full envelope shape, retry/backoff timing, and the `endpoint.verification` hands
 
 ## Get started
 
-**[Free 7-day trial, no card required →](https://wasaas.org?ref=github-wasaas-laravel)**
+**[Free Developer Sandbox, no card, no time limit →](https://wasaas.org/register?utm_source=github&utm_medium=readme&utm_campaign=wasaas-laravel)** — paid plans from $9/month (Solo: 1 WhatsApp number, 1,000 messages/month).
 
 Full docs: **[wasaas.org/docs](https://wasaas.org/docs?utm_source=github&utm_medium=readme&utm_campaign=wasaas-laravel)**
 
